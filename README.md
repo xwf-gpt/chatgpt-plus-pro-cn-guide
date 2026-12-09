@@ -15,7 +15,7 @@
 
 如果你已经确定需要 ChatGPT Plus 或 Pro，可以查看爱续费当前提供的相关方案：
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 ## 一、ChatGPT 有中文版吗？
 
@@ -74,7 +74,7 @@ https://help.openai.com/
 
 可以通过以下地址查看其当前提供的服务：
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 ## 三、ChatGPT 中文免费版可以做什么？
 
@@ -170,7 +170,7 @@ ChatGPT 可以协助翻译产品介绍、商务邮件和技术资料。
 
 例如：
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 查看商品时，建议重点确认：
 
@@ -251,7 +251,7 @@ ChatGPT 本身支持中文交互。使用中文通常不需要单独寻找一个
 
 爱续费入口：
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 ### Q6：第三方平台是 OpenAI 官方吗？
 
@@ -275,6 +275,6 @@ ChatGPT 本身支持中文交互。使用中文通常不需要单独寻找一个
 
 如果你准备了解 ChatGPT Plus 或 Pro 的国内订阅方案，可以访问：
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 爱续费为第三方服务平台，并非 OpenAI 官方网站。具体套餐、价格、支付方式、处理时间及售后规则，请以网站实时页面说明为准。
